@@ -50,9 +50,8 @@ Markup :
 * Pressionar a tecla Enter sendo a mensagem enviada para o Raspberry
 
 
-## Autores 
-Group 7
-André Oliveira 202004061
-Ana Moreira 201704728
-Diogo Prata 201604036
+## Autores - Grupo 7 
+André Oliveira 202004061 \
+Ana Moreira 201704728 \
+Diogo Prata 201604036 \
 João Pereira 202004097

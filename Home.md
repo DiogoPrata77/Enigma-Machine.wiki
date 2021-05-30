@@ -32,8 +32,27 @@ Como principais objetivos tivemos :
 [[https://github.com/DiogoPrata77/Enigma-Machine/blob/main/image/186564240_183373273679560_2341676533739590118_n.jpg]]
 
 ## Estado de Desenvolvimento
+O trabalho encontra-se totalmente desenvolvido, e alcançou os objetivos tidos em conta dentro do prazo proposto.
 
 ## Interação de Componentes
 
 
 <img src="https://github.com/DiogoPrata77/Enigma-Machine/blob/main/image/194297779_287068039763286_782003126400313180_n.jpg" width=50% height=50%>
+
+## Documentação dos componentes/módulos e interações
+# State Machines 
+Existem 4 tipos diferentes de inputs que o User pode dar, levando estes a diferentes estados das maquinas.
+Estes estados são compostos por : 
+Markup : 
+* Pressionar uma tecla fazendo o rotor se mover e atualizando o LCD
+* Pressionar o botão do pin pad fazendo uma atualização no LCD, depois disso o usuário tem 3 segundos para pressionar a mesma tecla e avançar no alfabeto
+* Pressionar a tecla Backspace , que fara com que o caracter anterior seja excluído
+* Pressionar a tecla Enter sendo a mensagem enviada para o Raspberry
+
+
+## Autores 
+Group 7
+André Oliveira 202004061
+Ana Moreira 201704728
+Diogo Prata 201604036
+João Pereira 202004097

@@ -34,4 +34,6 @@ Como principais objetivos tivemos :
 ## Estado de Desenvolvimento
 
 ## Interação de Componentes
-[[https://github.com/DiogoPrata77/Enigma-Machine/blob/main/image/194297779_287068039763286_782003126400313180_n.jpg]]
+
+
+<img src="https://github.com/DiogoPrata77/Enigma-Machine/blob/main/image/194297779_287068039763286_782003126400313180_n.jpg" width=50% height=50%>

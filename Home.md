@@ -34,13 +34,19 @@ Como principais objetivos tivemos :
 ## Estado de Desenvolvimento
 O trabalho encontra-se totalmente desenvolvido, e alcançou os objetivos tidos em conta dentro do prazo proposto.
 
-## Interação de Componentes
+# State Machines 
 
+## Arduino State Machine
+<img src="https://github.com/DiogoPrata77/Enigma-Machine/blob/main/image/arduino.png" width=50% height=50%>
+
+
+## Raspberry Pi State Machine
 
 <img src="https://github.com/DiogoPrata77/Enigma-Machine/blob/main/image/194297779_287068039763286_782003126400313180_n.jpg" width=50% height=50%>
 
-## Documentação dos componentes/módulos e interações
-# State Machines 
+
+
+
 Existem 4 tipos diferentes de inputs que o User pode dar, levando estes a diferentes estados das maquinas.
 Estes estados são compostos por : 
 Markup : 
@@ -49,6 +55,15 @@ Markup :
 * Pressionar a tecla Backspace , que fara com que o caracter anterior seja excluído
 * Pressionar a tecla Enter sendo a mensagem enviada para o Raspberry
 
+## Protocolo comunicação entre Arduino-Raspberry Pi
+### Arduino -> RbPi
+"0,PPP-WWW" corresponde à sequência de bytes com a informação de posição de cada um dos 3 rotores (P é uma letra alfabética de A-Z) e o wiring (W é um inteiro de 0-7).
+
+"1,<msg>" corresponde ao envio da mensagem em claro para o RbPi. A mensagem termina com \n caractere limitador de nova linha.
+
+### RbPi -> Arduino
+"<msg>$" apenas a mensagem é enviada. De modo a determinar o fim da transmição da mensagem, o caractere $ é enviado.
+$ é um caractere de controlo que permite facilitar a receção da mensagem programaticamente.
 
 ## Autores - Grupo 7 
 André Oliveira 202004061 \

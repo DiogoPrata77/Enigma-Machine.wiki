@@ -10,10 +10,11 @@ Welcome to the Enigma-Machine wiki!
 <h2 align="left" > 
 	Descrição
 </h2>
-No ambito da cadeira de Sistemas Distribuidos o nosso grupo decidiu escolher o trabalho Enigma Machine pois foi o que nos despertou um maior interresse.
-O objetivo fundamental deste projeto é implementar um sistema capaz de emular o comportamento de uma máquina Enigma, utilizando módulos separados. Para esta implementação o software é organizado em quatro partes principais que são a interface do usuário no Arduino-Uno, o mecanismo criptográfico, o banco de dados e a interface do usuário no Android. ( explicado mais a frente de maneira aprofundada ) .
-O Enigma é um dispositivo de codificação de fluxo elétrico e mecânico. Um usuário ajustaria os rotores para a posição inicial correta antes de digitar uma mensagem em uma máquina de escrever como um teclado. A configuração do rotor é a chave simétrica. Cada pressionamento de tecla acenderia uma lâmpada representando a permutação do caractere pressionado em seu caractere cifrado
 
+O objetivo deste projeto é implementar um sistema capaz de emular o comportamento de uma máquina Enigma, utilizando módulos separados. 
+Enigma é uma máquina de cifra simétrica de componentes mecânicas e elétricas. Um utilizador ajusta os rotores para a posição inicial correta (chave simétrica) antes de registar uma mensagem no teclado. Cada tecla premida faz acender uma lâmpada da permutação pseudoaleatória resultante (caractere cifrado).
+
+O código está organizado por diretorias, para cada componente (Arduino, Android e Raspberry Pi).
 
 <h2 align="left" > 
 	Objetivos

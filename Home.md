@@ -65,6 +65,9 @@ Markup :
 "<msg>$" apenas a mensagem é enviada. De modo a determinar o fim da transmição da mensagem, o caractere $ é enviado.
 $ é um caractere de controlo que permite facilitar a receção da mensagem programaticamente.
 
+# Demo
+https://github.com/DiogoPrata77/Enigma-Machine/blob/main/image/demo.webm
+
 ## Autores - Grupo 7 
 André Oliveira 202004061 \
 Ana Moreira 201704728 \
